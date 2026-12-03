@@ -4,11 +4,7 @@ import { faBars, faTimes } from "@fortawesome/free-solid-svg-icons";
 import logo from "../assets/logo.png";
 import { Link } from "react-router-dom";
 
-import React from "react";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faBars, faXmark } from "@fortawesome/free-solid-svg-icons";
-import PokemonLogo from "../assets/logo.png";
-import { Link } from "react-router-dom";
+
 
 const Nav = () => {
 
