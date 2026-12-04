@@ -45,7 +45,6 @@ const PokemonCard = ({ pokemon }) => {
  <div className="pokemon__btn">
           View Details
         </div>
-console.log(pokemon)
 
 
 

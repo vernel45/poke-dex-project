@@ -11,7 +11,7 @@ const PokemonList = () => {
            const response = await axios.get('https://pokeapi.co/api/v2/pokemon?limit=24&utm_source=chatgpt.com')
         }
     
-    )
+    
   return (
     <div>
       
