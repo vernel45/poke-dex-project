@@ -22,7 +22,7 @@ const Nav = () => {
 
         <Link to="/">
           <img
-            src={PokemonLogo}
+            src={logo}
             alt="Pokédex Logo"
             className="logo"
           />
@@ -46,25 +46,19 @@ const Nav = () => {
 
         <button
           className="btn__menu"
-          onClick={openMenu}
-          aria-label="Open menu"
-        >
+          onClick={openMenu}>
           <FontAwesomeIcon icon={faBars} />
         </button>
-
         <div className="menu__backdrop">
-
           <button
             className="btn__menu btn__menu--close"
-            onClick={closeMenu}
-            aria-label="Close menu"
-          >
-            <FontAwesomeIcon icon={faXmark} />
+            onClick={closeMenu}>
+            <FontAwesomeIcon icon={faTimes} />
           </button>
 
-          <ul className="menu__links">
+          <div className="menu__links">
 
-            <li className="menu__list">
+            <div className="menu__list">
               <Link
                 to="/"
                 className="menu__link"
@@ -72,9 +66,9 @@ const Nav = () => {
               >
                 Home
               </Link>
-            </li>
+            </div>
 
-            <li className="menu__list">
+            <div className="menu__list">
               <Link
                 to="/pokemon"
                 className="menu__link"
@@ -82,9 +76,9 @@ const Nav = () => {
               >
                 Explore Pokémon
               </Link>
-            </li>
+            </div>
 
-          </ul>
+          </div>
         </div>
       </div>
     </nav>
