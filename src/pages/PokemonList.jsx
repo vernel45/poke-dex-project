@@ -39,7 +39,7 @@ const PokemonList = () => {
 return (
   <section id="pokemon">
     <div className="pokemon__container">
-      <h1 className="pokemon__title">Explore Pokémon</h1>
+      <h1 className="pokemon__title">View Pokémon</h1>
       {loading && <h2>Loading Pokémon...</h2>}
       {error && <p>{error}</p>}
       <div className="pokemon__list">

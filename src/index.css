@@ -171,13 +171,13 @@ nav {
 }
 
 .pokemon__type {
-  padding: 6px 18px;
-  border-radius: 20px;
-  font-size: 20px;
-  font-weight: 600;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 12px 24px;
+  border-radius: 50px;
+  text-align: center;
+  min-width: 120px;
   text-transform: capitalize;
-  color: white;
-  background-color: #777;
 }
 
 .pokemon__info {
@@ -613,6 +613,52 @@ nav {
   color: #ffffff;
   font-size: 14px;
   opacity: 0.8;
+}
+
+/* SKELETON LOADER */
+
+.skeleton__id {
+  width: 40px;
+  height: 16px;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+}
+
+.skeleton__img {
+    width: 160px;
+    height: 160px;
+    background-color: #e0e0e0;
+    border-radius: 8px;
+    margin: 16px auto;
+}
+
+.skeleton__name {
+  width: 100px;
+  height: 24px;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+  margin: 12px auto;
+}
+
+.skeleton__types {
+  display: flex;
+  gap: 8px;
+  margin: 12px auto;
+}
+
+.skeleton__type {
+  width: 60px;
+  height: 24px;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+}
+
+.skeleton__height--weight {
+  width: 120px;
+  height: 24px;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+  margin: 12px auto;
 }
 
 /* TABLETS/ MOBILE MENU/ SMALL PHONES */
