@@ -3,23 +3,11 @@ import { Link } from "react-router-dom";
 
 const PokemonCard = ({ pokemon }) => {
   return (
-    <Link
-      to={`/pokemon/${pokemon.id}`}
-      className="pokemon__link"
-    >
+    <Link to={`/pokemon/${pokemon.id}`} className="pokemon__link">
       <div className="pokemon__card">
-        <p className="pokemon__id">
-          #{pokemon.id}
-        </p>
-        <img
-          src={pokemon.image}
-            alt={pokemon.name}
-          className="pokemon__img"/>
-          
-        
- <h2 className="pokemon__name">
-          {pokemon.name}
-        </h2>
+        <p className="pokemon__id">#{pokemon.id}</p>
+        <img src={pokemon.image} alt={pokemon.name} className="pokemon__img" />
+        <h2 className="pokemon__name">{pokemon.name}</h2>
         <div className="pokemon__types">
           {(pokemon.types ?? []).map((item) => (
             <div
@@ -31,7 +19,6 @@ const PokemonCard = ({ pokemon }) => {
           ))}
         </div>
         <div className="pokemon__info">
-
           <div className="pokemon__height">
             <p>Height</p>
             <h4>{pokemon.height / 10} m</h4>
@@ -42,16 +29,11 @@ const PokemonCard = ({ pokemon }) => {
             <h4>{pokemon.weight / 10} kg</h4>
           </div>
         </div>
- <div className="pokemon__btn">
-          View Details
-        </div>
-
-
-
+        <div className="pokemon__btn">View Details</div>
+     
       </div>
-      </Link>
-  )
-}
+    </Link>
+  );
+};
 
-export default PokemonCard
-
+export default PokemonCard;

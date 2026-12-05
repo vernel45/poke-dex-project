@@ -23,7 +23,7 @@ const Home = () => {
           };
         }),
       );
-
+  
       setPokemon(pokemonDetails);
       const firstPokemon = data.results[0];
 
