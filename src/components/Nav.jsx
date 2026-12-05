@@ -38,7 +38,7 @@ const Nav = () => {
 
           <li className="nav__list">
             <Link to="/pokemon" className="nav__link">
-              Explore Pokémon
+              View Pokémon
             </Link>
           </li>
 

@@ -63,6 +63,7 @@ nav {
     font-size: 12px;
     color: white;
     text-decoration: none;
+    text-shadow:  rgb(8, 31, 240);
   }
 
   .nav__link:hover {
@@ -146,6 +147,7 @@ nav {
   margin: 16px auto;
   display: block;
   transition: transform 300ms ease;
+
 }
 
 .pokemon__card:hover .pokemon__img {
@@ -171,7 +173,7 @@ nav {
 .pokemon__type {
   padding: 6px 18px;
   border-radius: 20px;
-  font-size: 14px;
+  font-size: 20px;
   font-weight: 600;
   text-transform: capitalize;
   color: white;
@@ -225,6 +227,7 @@ nav {
 
 .pokemon__type.fire {
   background-color: #ee8130;
+  font-size: 14px;
 }
 
 .pokemon__type.water {
@@ -329,6 +332,8 @@ nav {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 24px;
+  object-fit: contain;
+
 }
 
 .pokemon__link {
