@@ -5,6 +5,7 @@ import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import PokemonList from "./pages/PokemonList";
 
+
 const App = () => {
   return (
     <Router>
