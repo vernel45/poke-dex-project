@@ -5,6 +5,7 @@ import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import PokemonList from "./components/PokemonList";
 import Pokemon from "./pages/Pokemon";
+import PokemonDetails from "./pages/PokemonDetails";
 
 const App = () => {
   return (
@@ -14,7 +15,7 @@ const App = () => {
       <Routes>
         <Route path="/" element={<Home />} />
          <Route path="/pokemon" element={<PokemonList />} />
-         <Route path="/pokemon/:id" element={<Pokemon />} />
+         <Route path="/pokemon/:id" element={<PokemonDetails />} />
       </Routes>
 
       <Footer />
