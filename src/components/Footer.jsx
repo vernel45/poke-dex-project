@@ -32,7 +32,7 @@ const Footer = () => {
 
           <div className="footer__list">
             <Link to="/pokemon" className="footer__link">
-              Explore Pokémon
+              View Pokémon
             </Link>
           </div>
 

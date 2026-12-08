@@ -1,15 +1,17 @@
 import React from "react";
 import { useEffect, useState } from "react";
 import axios from "axios";
-import PokemonCard from "../components/PokemonCard";
-import Skeleton from "../components/Skeleton";
+import PokemonCard from "./PokemonCard.jsx";
+import Skeleton from "./Skeleton.jsx";
 import Search from "../ui/Search.jsx";
+import Filter from "../ui/Filter.jsx";
 
 const PokemonList = () => {
   const [pokemon, setPokemon] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [searchTerm, setSearchTerm] = useState("");
+  const [filter, setFilter] = useState("default");
 
   const api = "https://pokeapi.co/api/v2/pokemon?limit=24";
   async function fetchPokemon() {
@@ -40,39 +42,30 @@ const PokemonList = () => {
     fetchPokemon();
   }, []);
 
-return (
-  <section id="pokemon">
-    <div className="pokemon__container">
-
-      <h1 className="pokemon__title">
-        Explore Pokémon
-      </h1>
-
-<Search searchPokemon={setSearchTerm} />
-      <div className="pokemon__list">
-        {loading ? (
-          <>
-            {new Array(8).fill(0).map((_, index) => (
-              <Skeleton key={index} />
-            ))}
-          </>
-        ) : error ? (
-          <p>{error}</p>
-        ) : (
-          <>
-            {pokemon.map((item) => (
-              <PokemonCard
-                key={item.id}
-                pokemon={item}
-              />
-            ))}
-          </>
-        )}
+  return (
+    <section id="pokemon">
+      <div className="pokemon__container">
+        <Search searchPokemon={setSearchTerm} />
+        <Filter filter={filter} setFilter={setFilter} />
+        <div className="pokemon__list">
+          {loading ? (
+            <>
+              {new Array(8).fill(0).map((_, index) => (
+                <Skeleton key={index} />
+              ))}
+            </>
+          ) : error ? (
+            <p>{error}</p>
+          ) : (
+            <>
+              {pokemon.map((item) => (
+                <PokemonCard key={item.id} pokemon={item} />
+              ))}
+            </>
+          )}
+        </div>
       </div>
-
-    </div>
-  </section>
-);
-
+    </section>
+  );
 };
 export default PokemonList;

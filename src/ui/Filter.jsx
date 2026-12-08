@@ -11,8 +11,8 @@ const Filter = ({ filter, setFilter }) => {
         onChange={(event) => setFilter(event.target.value)}
       >
         <option value="default">Sort Pokemon</option>
-        <option value="Alphabetical">A-Z</option>
-        <option value="Alphabetical">Z-A</option>
+        <option value="A-Z">A-Z</option>
+        <option value="Z-A">Z-A</option>
         <option value="ID">ID</option>
       </select>
     </div>

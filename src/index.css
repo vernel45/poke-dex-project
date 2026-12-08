@@ -127,8 +127,6 @@ nav {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
-/* POKEMON ID */
-
 .pokemon__id {
   position: absolute;
   top: 16px;
@@ -138,8 +136,6 @@ nav {
   font-weight: 600;
 }
 
-/* POKEMON IMAGE */
-
 .pokemon__img {
   width: 160px;
   height: 160px;
@@ -147,7 +143,6 @@ nav {
   margin: 16px auto;
   display: block;
   transition: transform 300ms ease;
-
 }
 
 .pokemon__card:hover .pokemon__img {
@@ -534,6 +529,142 @@ nav {
 }
 
 
+/* SEARCH BAR */
+
+.search__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+  width: 100%;
+}
+
+.search__title {
+  font-size: 36px;
+  font-family: "Press Start 2P", cursive;
+  font-weight: 800;
+  margin-bottom: 24px;
+  color: #060ef5;
+  text-shadow: 4px 2px 0px #fa0404;
+  text-align: center;
+}
+
+.search__form {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 600px;
+  background-color: white;
+  border: 2px solid #dc2626;
+  border-radius: 50px;
+  padding: 6px;
+  box-shadow: 0 5px 0 #991b1b,
+              0 8px 15px rgba(0, 0, 0, 0.15);
+  transition: all 300ms ease;
+}
+
+.search__bar {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 14px 20px;
+  font-size: 16px;
+  color: #222;
+}
+
+.search__bar::placeholder {
+  color: #999;
+}
+
+.search__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border: none;
+  border-radius: 50%;
+  background-color: #dc2626;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 3px 0 #991b1b;
+  transition: all 300ms ease;
+}
+
+.search__btn:hover {
+  background-color: #b91c1c;
+  transform: translateY(-2px);
+}
+
+.search__btn:active {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+
+.search__form:focus-within {
+  border-color: #ff3333;
+  box-shadow: 0 5px 0 #991b1b,
+              0 0 15px rgba(220, 38, 38, 0.3);
+}
+
+/* FILTER */
+
+.filter__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.results__title {
+  font-size: 22px;
+  font-family: "Press Start 2P", cursive;
+  font-weight: 800;
+  color: #060ef5;
+  text-shadow: 2px 2px 0px #fb0404;
+}
+
+.filter {
+  width: 200px;
+  padding: 12px 16px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+  background-color: #fff;
+  border: 2px solid #dc2626;
+  border-radius: 10px;
+  box-shadow: 0 4px 0 #991b1b;
+  cursor: pointer;
+  transition: all 300ms ease;
+}
+
+.filter:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #991b1b;
+}
+
+.filter:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #991b1b;
+}
+
+.filter:focus {
+  outline: 2px solid #dc2626;
+  outline-offset: 3px;
+}
+
+.filter option {
+  background-color: white;
+  color: #222;
+}
 
 /* FOOTER */
 
@@ -799,5 +930,77 @@ nav {
 @media (prefers-reduced-motion: reduce) {
   .skeleton * {
     animation: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .search__container {
+    padding: 24px 16px;
+  }
+
+  .search__title {
+    font-size: 26px;
+  }
+
+  .search__bar {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .search__btn {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .pokemon__list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  #pokemon {
+    padding: 24px 16px 40px;
+  }
+
+  .pokemon__list {
+    grid-template-columns: 1fr;
+    max-width: 380px;
+    gap: 24px;
+  }
+
+  .search__title {
+    font-size: 28px;
+  }
+
+  .search__bar {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .search__btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .filter__container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .results__title {
+    font-size: 24px;
+  }
+
+  .filter {
+    width: 100%;
+    max-width: 380px;
+  }
+
+  .pokemon__name {
+    font-size: 24px;
   }
 }

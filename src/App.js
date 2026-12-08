@@ -3,8 +3,8 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Nav from "./components/Nav";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
-import PokemonList from "./pages/PokemonList";
-
+import PokemonList from "./components/PokemonList";
+import Pokemon from "./pages/Pokemon";
 
 const App = () => {
   return (
@@ -14,6 +14,7 @@ const App = () => {
       <Routes>
         <Route path="/" element={<Home />} />
          <Route path="/pokemon" element={<PokemonList />} />
+         <Route path="/pokemon/:id" element={<Pokemon />} />
       </Routes>
 
       <Footer />
