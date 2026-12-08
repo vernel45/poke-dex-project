@@ -42,6 +42,10 @@ const PokemonList = () => {
     fetchPokemon();
   }, []);
 
+  const filteredPokemon = pokemon.filter((item) =>
+  item.name.toLowerCase().includes(searchTerm.toLowerCase())
+);
+
   return (
     <section id="pokemon">
       <div className="pokemon__container">

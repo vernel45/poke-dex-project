@@ -4,7 +4,6 @@ import Nav from "./components/Nav";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import PokemonList from "./components/PokemonList";
-import Pokemon from "./pages/Pokemon";
 import PokemonDetails from "./pages/PokemonDetails";
 
 const App = () => {
