@@ -13,7 +13,7 @@ const PokemonList = () => {
   const [searchTerm, setSearchTerm] = useState("");
   const [filter, setFilter] = useState("default");
 
-  const api = "https://pokeapi.co/api/v2/pokemon?limit=24";
+  const api = "https://pokeapi.co/api/v2/pokemon?limit=151";
   async function fetchPokemon() {
     try {
       setLoading(true);
@@ -43,7 +43,11 @@ const PokemonList = () => {
   }, []);
 
   const filteredPokemon = pokemon.filter((item) =>
-  item.name.toLowerCase().includes(searchTerm.toLowerCase())
+  item.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
+  item.id.toString().includes(searchTerm) ||
+  item.types.some((type) =>
+    type.type.name.includes(searchTerm.toLowerCase())
+  )
 );
 
   return (
@@ -62,7 +66,7 @@ const PokemonList = () => {
             <p>{error}</p>
           ) : (
             <>
-              {pokemon.map((item) => (
+              {filteredPokemon.map((item) => (
                 <PokemonCard key={item.id} pokemon={item} />
               ))}
             </>

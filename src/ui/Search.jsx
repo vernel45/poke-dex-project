@@ -9,6 +9,7 @@ const Search = ({searchPokemon}) => {
     event.preventDefault();
     searchPokemon(searchTerm.trim());
   };
+  
   return (
     <div className="search__container">
       <h1 className="search__title">Search Pokemon</h1>
