@@ -50,6 +50,14 @@ const PokemonList = () => {
   )
 );
 
+if (filter === "A-Z") {
+    filteredPokemon.sort((a, b) => a.name.localeCompare(b.name));
+  } else if (filter === "Z-A") {
+    filteredPokemon.sort((a, b) => b.name.localeCompare(a.name));
+  } else if (filter === "ID") {
+    filteredPokemon.sort((a, b) => a.id - b.id);
+  }
+
   return (
     <section id="pokemon">
       <div className="pokemon__container">
